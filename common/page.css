@@ -1,0 +1,14 @@
+.page {
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  font-family: var(--font-default);
+  scroll-behavior: smooth;
+}
+
+.page__main {
+  overflow-x: hidden;
+}
+
+.section-anchor {
+  scroll-margin-top: var(--header-height);
+}

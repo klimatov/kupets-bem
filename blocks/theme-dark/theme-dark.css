@@ -1,0 +1,6 @@
+.theme-dark {
+  --local-bg: var(--color-bg);
+  --local-text: var(--color-heading);
+  background-color: var(--local-bg);
+  color: var(--local-text);
+}

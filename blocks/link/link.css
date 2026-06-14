@@ -1,0 +1,37 @@
+.link {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+.link:hover {
+  color: var(--color-accent-hover);
+}
+
+.link--nav {
+  font-family: var(--font-nav);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-nav);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.link--nav:hover {
+  color: var(--color-accent-hover);
+}
+
+.link--external {
+  font-weight: 600;
+}
+
+.link--contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-heading);
+}
+
+.link--contact:hover {
+  color: var(--color-accent);
+}
