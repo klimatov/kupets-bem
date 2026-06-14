@@ -6,7 +6,7 @@
 
 Статический лендинг пивного бара **«Купец&Кo»** (Красноярск), свёрстанный по методологии **БЭМ** без UI-фреймворков.
 
-**Демо (GitHub Pages):** `https://klimatov.github.io/kupets-bem/`
+**Демо (GitHub Pages):** [https://klimatov.github.io/kupets-bem/](https://klimatov.github.io/kupets-bem/)
 
 ## Описание
 
@@ -69,7 +69,3 @@ npx serve .
 - **Микс:** `class="header theme-dark"` — два блока на одном узле
 
 Подробнее: [BEM_TREE.md](./BEM_TREE.md)
-
-## Автор
-
-Павел Климатов · IThub · 2026
